@@ -1,0 +1,9 @@
+(REGISTRATION) => This is where a new user creates and account.
+                Django stores their information in a database include a hashed password
+
+
+(LOGIN) => An existing user provides their credentials. Django checks whether they are valid
+        and provids an authenticated session.
+
+
+(LOGOUT) => Django ends the users authenticated session, meaning they are nolonger logged in 
